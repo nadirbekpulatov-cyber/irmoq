@@ -1,6 +1,6 @@
 // Офлайн: после первого открытия с интернетом страница работает без сети целиком, со звуком.
 // VERSION пишет build/build.py (хеш всех файлов) — руками не править. Новая версия скачивается один раз, старая удаляется.
-const VERSION = 'e9d61375e6';
+const VERSION = 'a813958954';
 const CACHE = 'irmoq-' + VERSION;
 const abs = (p) => new URL(p, self.registration.scope).href;
 
